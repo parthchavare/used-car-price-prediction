@@ -194,7 +194,7 @@ if st.button("Predict Price"):
         st.success(f"Predicted Price: ₹{pred_price:,.0f}")
 
         with st.expander("Input Summary"):
-            st.dataframe(input_df, use_container_width=True)
+            st.dataframe(input_df, width="stretch")
 
         if model_name.lower() in ["z4", "x5", "x3", "x1"] and pred_price < 1500000:
             st.warning(
